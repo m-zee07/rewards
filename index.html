@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards Giant - Get $100 Roblox Game Card</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        * { 
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .progress-bar {
+            transition: width 0.5s ease;
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .pulse-btn {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .question-card {
+            min-height: 450px;
+        }
+        
+        .roblox-gradient {
+            background: linear-gradient(135deg, #e4002b 0%, #ff4757 100%);
+        }
+        
+        .hero-image {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-image::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to right, transparent 0%, rgba(255,255,255,0.1) 100%);
+        }
+        
+        .status-badge {
+            animation: statusPulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes statusPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            50% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+        }
+        
+        .card-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.3s ease;
+        }
+        
+        .card-3d:hover {
+            transform: translateY(-5px) rotateX(2deg);
+        }
+        
+        .shimmer {
+            background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.3) 50%, transparent 100%);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        
+        .answer-btn {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .answer-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .answer-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="bg-blue-700 shadow-2xl sticky top-0 z-50 backdrop-blur-md bg-opacity-95">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-lg">
+                        <i class="fas fa-gift text-blue-700 text-2xl"></i>
+                    </div>
+                    <span class="text-2xl font-black text-white tracking-tight">REWARDS GIANT</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6 text-white text-sm">
+                    <a href="#" class="hover:text-blue-200 transition font-medium">Privacy Policy</a>
+                    <span class="text-blue-300">|</span>
+                    <a href="#" class="hover:text-blue-200 transition font-medium">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container mx-auto px-4 py-8 md:py-12">
+        <div class="max-w-6xl mx-auto">
+            
+            <!-- Hero Section -->
+            <div id="heroSection" class="bg-white rounded-3xl shadow-2xl overflow-hidden mb-8 card-3d">
+                <div class="grid md:grid-cols-2 gap-0">
+                    <!-- Left Side - Image -->
+                    <div class="relative hero-image bg-gradient-to-br from-yellow-100 to-orange-100">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=700&h=600&fit=crop" 
+                             alt="Happy Woman with Laptop" 
+                             class="w-full h-full object-cover">
+                        <div class="absolute bottom-6 left-6 status-badge bg-green-500 text-white px-5 py-3 rounded-full flex items-center space-x-2 shadow-2xl font-bold">
+                            <i class="fas fa-check-circle text-xl"></i>
+                            <span class="text-lg">Verified Offer</span>
+                        </div>
+                        <div class="absolute top-6 right-6 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full shadow-lg">
+                            <span class="text-sm font-bold text-gray-800">
+                                <i class="fas fa-users text-blue-600 mr-1"></i>
+                                2,847 claimed today
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Side - Offer -->
+                    <div class="p-8 md:p-12 flex flex-col justify-center bg-gradient-to-br from-white to-blue-50">
+                        <div class="mb-8">
+                            <div class="flex items-center space-x-3 mb-6">
+                                <span class="text-sm font-bold text-gray-600 uppercase tracking-wide">Status:</span>
+                                <span class="text-green-600 font-black text-lg flex items-center">
+                                    <i class="fas fa-check-circle mr-2"></i>
+                                    Available
+                                </span>
+                            </div>
+                            <h1 class="text-3xl md:text-4xl font-black text-gray-800 mb-4 leading-tight">
+                                Complete four deals and get a
+                            </h1>
+                            <h2 class="text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-pink-600 mb-8 leading-tight">
+                                $100 ROBLOX<br>GAME CARD
+                            </h2>
+                        </div>
+                        
+                        <!-- Roblox Gift Card Visual -->
+                        <div class="roblox-gradient rounded-2xl p-8 text-white mb-6 shadow-2xl relative overflow-hidden">
+                            <div class="shimmer absolute inset-0"></div>
+                            <div class="relative z-10">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <div class="flex items-center space-x-3 mb-3">
+                                            <i class="fas fa-gamepad text-3xl"></i>
+                                            <div class="text-2xl font-black tracking-wide">ROBLOX</div>
+                                        </div>
+                                        <div class="text-7xl font-black mb-2">$100</div>
+                                        <div class="text-lg font-semibold opacity-90">GAME CARD</div>
+                                    </div>
+                                    <div class="w-24 h-24 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center border-2 border-white/30">
+                                        <i class="fas fa-gift text-5xl"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <p class="text-xs text-gray-500 mb-6 text-center font-medium">
+                            *UPON COMPLETION OF CUSTOMER & PROGRAM REQUIREMENTS
+                        </p>
+                        
+                        <button onclick="startSurvey()" class="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-black py-5 px-8 rounded-2xl text-xl shadow-2xl transform hover:scale-105 transition-all pulse-btn relative overflow-hidden">
+                            <span class="relative z-10 flex items-center justify-center">
+                                <i class="fas fa-play-circle mr-3 text-2xl"></i>
+                                START NOW - IT'S FREE
+                            </span>
+                        </button>
+                        
+                        <div class="mt-6 flex items-center justify-center space-x-6 text-sm text-gray-600">
+                            <span class="flex items-center">
+                                <i class="fas fa-clock text-blue-600 mr-2"></i>
+                                2 min survey
+                            </span>
+                            <span class="flex items-center">
+                                <i class="fas fa-shield-alt text-green-600 mr-2"></i>
+                                100% Secure
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Survey Section (Hidden Initially) -->
+            <div id="surveySection" class="hidden">
+                <!-- Progress Bar -->
+                <div class="bg-white rounded-2xl shadow-xl p-6 mb-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-sm font-bold text-gray-500 uppercase tracking-wide">Question</span>
+                            <span class="text-2xl font-black text-blue-600 ml-2">
+                                <span id="currentQuestion">1</span>/<span class="text-gray-400">5</span>
+                            </span>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-black text-green-600"><span id="progressPercent">20</span>%</div>
+                            <div class="text-xs text-gray-500 font-semibold">Complete</div>
+                        </div>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-4 shadow-inner">
+                        <div id="progressBar" class="progress-bar bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 h-4 rounded-full shadow-lg" style="width: 20%"></div>
+                    </div>
+                </div>
+
+                <!-- Question Card -->
+                <div class="bg-white rounded-3xl shadow-2xl overflow-hidden question-card card-3d">
+                    <div class="bg-gradient-to-r from-gray-800 via-gray-900 to-black text-white p-10 text-center relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-10">
+                            <div class="absolute top-0 left-0 w-40 h-40 bg-blue-500 rounded-full blur-3xl"></div>
+                            <div class="absolute bottom-0 right-0 w-40 h-40 bg-purple-500 rounded-full blur-3xl"></div>
+                        </div>
+                        <div class="relative z-10">
+                            <p class="text-green-400 font-bold mb-6 text-lg flex items-center justify-center">
+                                <i class="fas fa-arrow-right mr-3 animate-pulse"></i>
+                                Answer to proceed towards your reward
+                            </p>
+                            <h3 id="questionText" class="text-3xl md:text-4xl font-black leading-tight">
+                                Do you like Roblox?
+                            </h3>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8 md:p-12 bg-gradient-to-br from-gray-50 to-blue-50">
+                        <div id="answersContainer" class="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+                            <!-- Answers will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Redirect Section (Hidden Initially) -->
+            <div id="finalSection" class="hidden">
+                <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-16 text-center card-3d">
+                    <div class="mb-10">
+                        <div class="inline-block relative">
+                            <i class="fas fa-check-circle text-green-500 text-8xl mb-6 animate-bounce"></i>
+                            <div class="absolute -top-2 -right-2 w-8 h-8 bg-yellow-400 rounded-full animate-ping"></div>
+                        </div>
+                        <h2 class="text-4xl md:text-5xl font-black text-gray-800 mb-4">
+                            Congratulations! 🎉
+                        </h2>
+                        <p class="text-xl md:text-2xl text-gray-600 mb-4 max-w-2xl mx-auto leading-relaxed">
+                            You've successfully completed the survey!
+                        </p>
+                        <p class="text-lg text-gray-500 max-w-xl mx-auto">
+                            Click the button below to claim your <span class="font-bold text-red-600">$100 Roblox Game Card</span> now.
+                        </p>
+                    </div>
+                    
+                    <div class="roblox-gradient rounded-2xl p-10 text-white mb-10 max-w-md mx-auto shadow-2xl relative overflow-hidden">
+                        <div class="shimmer absolute inset-0"></div>
+                        <div class="relative z-10">
+                            <div class="flex items-center justify-center space-x-3 mb-3">
+                                <i class="fas fa-gamepad text-3xl"></i>
+                                <div class="text-2xl font-black">ROBLOX</div>
+                            </div>
+                            <div class="text-7xl font-black mb-3">$100</div>
+                            <div class="text-xl font-bold">GAME CARD</div>
+                            <div class="mt-4 text-sm opacity-90">Ready to claim!</div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.aplfb8trk.com/398JFRP7/CJNCZSR/?sub1=s">
+                        <button class="bg-gradient-to-r from-green-500 via-green-600 to-green-700 hover:from-green-600 hover:via-green-700 hover:to-green-800 text-white font-black py-6 px-16 rounded-2xl text-2xl shadow-2xl transform hover:scale-105 transition-all pulse-btn mb-6">
+                            <i class="fas fa-gift mr-3 text-3xl"></i>
+                            CLAIM MY $100 REWARD NOW
+                        </button>
+                    </a>
+                    
+                    <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-600 mb-8">
+                        <span class="flex items-center bg-green-50 px-4 py-2 rounded-full">
+                            <i class="fas fa-bolt text-green-600 mr-2"></i>
+                            <span class="font-semibold">Instant Delivery</span>
+                        </span>
+                        <span class="flex items-center bg-blue-50 px-4 py-2 rounded-full">
+                            <i class="fas fa-shield-alt text-blue-600 mr-2"></i>
+                            <span class="font-semibold">100% Secure</span>
+                        </span>
+                        <span class="flex items-center bg-purple-50 px-4 py-2 rounded-full">
+                            <i class="fas fa-gift text-purple-600 mr-2"></i>
+                            <span class="font-semibold">No Purchase Required</span>
+                        </span>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-yellow-50 to-orange-50 border-2 border-yellow-200 rounded-xl p-6 max-w-2xl mx-auto">
+                        <div class="flex items-start space-x-4">
+                            <i class="fas fa-info-circle text-yellow-600 text-2xl mt-1"></i>
+                            <div class="text-left">
+                                <h4 class="font-bold text-gray-800 mb-2">Important Note:</h4>
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Your reward will be delivered instantly after verification. Make sure to complete all required steps to receive your $100 Roblox Game Card.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- About Section -->
+            <div class="bg-white rounded-3xl shadow-xl p-8 md:p-12 mt-8">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-black text-gray-800 mb-4">How It Works</h3>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                        Get your $100 Roblox Game Card in 3 simple steps
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                    <div class="text-center group">
+                        <div class="relative inline-block mb-6">
+                            <div class="w-24 h-24 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto shadow-xl transform group-hover:scale-110 transition-all">
+                                <i class="fas fa-clipboard-list text-white text-4xl"></i>
+                            </div>
+                            <div class="absolute -top-2 -right-2 w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-black text-lg shadow-lg">
+                                1
+                            </div>
+                        </div>
+                        <h4 class="font-black text-xl text-gray-800 mb-3">Complete Survey</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            Answer 5 quick questions about your gaming preferences. Takes less than 2 minutes!
+                        </p>
+                    </div>
+                    
+                    <div class="text-center group">
+                        <div class="relative inline-block mb-6">
+                            <div class="w-24 h-24 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto shadow-xl transform group-hover:scale-110 transition-all">
+                                <i class="fas fa-check-circle text-white text-4xl"></i>
+                            </div>
+                            <div class="absolute -top-2 -right-2 w-10 h-10 bg-green-600 text-white rounded-full flex items-center justify-center font-black text-lg shadow-lg">
+                                2
+                            </div>
+                        </div>
+                        <h4 class="font-black text-xl text-gray-800 mb-3">Get Verified</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            Your responses help us improve our services and verify your eligibility for rewards.
+                        </p>
+                    </div>
+                    
+                    <div class="text-center group">
+                        <div class="relative inline-block mb-6">
+                            <div class="w-24 h-24 bg-gradient-to-br from-purple-500 to-pink-600 rounded-2xl flex items-center justify-center mx-auto shadow-xl transform group-hover:scale-110 transition-all">
+                                <i class="fas fa-gift text-white text-4xl"></i>
+                            </div>
+                            <div class="absolute -top-2 -right-2 w-10 h-10 bg-purple-600 text-white rounded-full flex items-center justify-center font-black text-lg shadow-lg">
+                                3
+                            </div>
+                        </div>
+                        <h4 class="font-black text-xl text-gray-800 mb-3">Claim Reward</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            Receive your $100 Roblox Game Card code instantly and start playing right away!
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Trust Indicators -->
+                <div class="mt-12 pt-12 border-t border-gray-200">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                        <div>
+                            <div class="text-4xl font-black text-blue-600 mb-2">2.5M+</div>
+                            <div class="text-sm text-gray-600 font-semibold">Happy Users</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-black text-green-600 mb-2">98%</div>
+                            <div class="text-sm text-gray-600 font-semibold">Success Rate</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-black text-purple-600 mb-2">24/7</div>
+                            <div class="text-sm text-gray-600 font-semibold">Support</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-black text-red-600 mb-2">100%</div>
+                            <div class="text-sm text-gray-600 font-semibold">Secure</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="bg-gradient-to-br from-blue-600 to-purple-600 rounded-3xl shadow-2xl p-8 md:p-12 mt-8 text-white">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-black mb-4">What Gamers Say</h3>
+                    <div class="flex items-center justify-center space-x-2">
+                        <div class="flex text-yellow-400 text-2xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-2xl font-bold ml-2">4.9/5</span>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20">
+                        <div class="flex items-center mb-4">
+                            <img src="https://i.pravatar.cc/60?img=33" alt="User" class="w-12 h-12 rounded-full mr-3 border-2 border-white">
+                            <div>
+                                <h5 class="font-bold">Alex M.</h5>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-white/90 leading-relaxed">
+                            "Got my Roblox card in minutes! Super easy process and totally legit. Already bought some cool items!"
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20">
+                        <div class="flex items-center mb-4">
+                            <img src="https://i.pravatar.cc/60?img=15" alt="User" class="w-12 h-12 rounded-full mr-3 border-2 border-white">
+                            <div>
+                                <h5 class="font-bold">Sarah K.</h5>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-white/90 leading-relaxed">
+                            "I was skeptical at first but this actually works! My son is so happy with his new Robux. Thank you!"
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20">
+                        <div class="flex items-center mb-4">
+                            <img src="https://i.pravatar.cc/60?img=22" alt="User" class="w-12 h-12 rounded-full mr-3 border-2 border-white">
+                            <div>
+                                <h5 class="font-bold">Mike T.</h5>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-white/90 leading-relaxed">
+                            "Best rewards site ever! Fast, secure, and actually delivers. I've claimed 3 cards already!"
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-4 gap-8 mb-8">
+                    <div class="md:col-span-2">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center">
+                                <i class="fas fa-gift text-white text-2xl"></i>
+                            </div>
+                            <span class="text-2xl font-black">REWARDS GIANT</span>
+                        </div>
+                        <p class="text-gray-400 leading-relaxed mb-4">
+                            Your trusted platform for earning premium gift cards and rewards. Join millions of satisfied users worldwide.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 bg-gray-800 hover:bg-blue-600 rounded-lg flex items-center justify-center transition">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-800 hover:bg-blue-400 rounded-lg flex items-center justify-center transition">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-800 hover:bg-pink-600 rounded-lg flex items-center justify-center transition">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                        <ul class="space-y-2 text-gray-400">
+                            <li><a href="#" class="hover:text-white transition">How It Works</a></li>
+                            <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                            <li><a href="#" class="hover:text-white transition">Support</a></li>
+                            <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Legal</h4>
+                        <ul class="space-y-2 text-gray-400">
+                            <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                            <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                            <li><a href="#" class="hover:text-white transition">Cookie Policy</a></li>
+                            <li><a href="#" class="hover:text-white transition">Disclaimer</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="border-t border-gray-800 pt-8 text-center">
+                    <p class="text-gray-400 text-sm">
+                        &copy; 2024 Rewards Giant. All rights reserved. | 
+                        <span class="text-green-400 font-semibold">SSL Secured</span> | 
+                        <span class="text-blue-400 font-semibold">Trusted by 2.5M+ Users</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // Survey Questions for Roblox
+        const questions = [
+            {
+                question: "Do you like Roblox?",
+                answers: ["Yes", "No"]
+            },
+            {
+                question: "How often do you play Roblox?",
+                answers: ["Daily", "Weekly", "Monthly", "Rarely"]
+            },
+            {
+                question: "What's your favorite Roblox game genre?",
+                answers: ["Adventure", "Roleplay", "Simulator", "Shooter"]
+            },
+            {
+                question: "Do you purchase Robux regularly?",
+                answers: ["Yes, frequently", "Sometimes", "Rarely", "Never"]
+            },
+            {
+                question: "Would you recommend Roblox to friends?",
+                answers: ["Definitely", "Probably", "Maybe", "No"]
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+
+        function startSurvey() {
+            document.getElementById('heroSection').classList.add('hidden');
+            document.getElementById('surveySection').classList.remove('hidden');
+            document.getElementById('surveySection').classList.add('fade-in');
+            loadQuestion();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function loadQuestion() {
+            const question = questions[currentQuestionIndex];
+            document.getElementById('questionText').textContent = question.question;
+            document.getElementById('currentQuestion').textContent = currentQuestionIndex + 1;
+            
+            const progress = ((currentQuestionIndex + 1) / questions.length) * 100;
+            document.getElementById('progressPercent').textContent = Math.round(progress);
+            document.getElementById('progressBar').style.width = progress + '%';
+
+            const answersContainer = document.getElementById('answersContainer');
+            answersContainer.innerHTML = '';
+
+            question.answers.forEach((answer, index) => {
+                const button = document.createElement('button');
+                button.className = 'answer-btn bg-gradient-to-r from-red-500 to-pink-500 hover:from-red-600 hover:to-pink-600 text-white font-bold py-6 px-8 rounded-2xl text-xl shadow-xl transform hover:scale-105 transition-all relative overflow-hidden';
+                button.innerHTML = `<span class="relative z-10">${answer}</span>`;
+                button.onclick = () => nextQuestion();
+                
+                // Stagger animation
+                setTimeout(() => {
+                    button.style.opacity = '0';
+                    button.style.transform = 'translateY(20px)';
+                    answersContainer.appendChild(button);
+                    setTimeout(() => {
+                        button.style.transition = 'all 0.3s ease';
+                        button.style.opacity = '1';
+                        button.style.transform = 'translateY(0)';
+                    }, 50);
+                }, index * 100);
+            });
+        }
+
+        function nextQuestion() {
+            currentQuestionIndex++;
+            
+            if (currentQuestionIndex < questions.length) {
+                document.getElementById('surveySection').classList.remove('fade-in');
+                setTimeout(() => {
+                    loadQuestion();
+                    document.getElementById('surveySection').classList.add('fade-in');
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }, 100);
+            } else {
+                showFinalSection();
+            }
+        }
+
+        function showFinalSection() {
+            document.getElementById('surveySection').classList.add('hidden');
+            document.getElementById('finalSection').classList.remove('hidden');
+            document.getElementById('finalSection').classList.add('fade-in');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            
+            // Confetti effect
+            createConfetti();
+        }
+
+        function createConfetti() {
+            const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#f9ca24', '#f0932b', '#e74c3c', '#9b59b6'];
+            const confettiCount = 100;
+            
+            for (let i = 0; i < confettiCount; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.style.position = 'fixed';
+                    confetti.style.width = Math.random() * 10 + 5 + 'px';
+                    confetti.style.height = Math.random() * 10 + 5 + 'px';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.left = Math.random() * window.innerWidth + 'px';
+                    confetti.style.top = '-20px';
+                    confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+                    confetti.style.pointerEvents = 'none';
+                    confetti.style.zIndex = '9999';
+                    confetti.style.opacity = '0.8';
+                    document.body.appendChild(confetti);
+
+                    let pos = -20;
+                    let rotation = 0;
+                    let horizontalDrift = (Math.random() - 0.5) * 2;
+                    let leftPos = parseFloat(confetti.style.left);
+                    
+                    const fall = setInterval(() => {
+                        if (pos > window.innerHeight + 20) {
+                            clearInterval(fall);
+                            confetti.remove();
+                        } else {
+                            pos += Math.random() * 3 + 2;
+                            rotation += Math.random() * 10;
+                            leftPos += horizontalDrift;
+                            confetti.style.top = pos + 'px';
+                            confetti.style.left = leftPos + 'px';
+                            confetti.style.transform = `rotate(${rotation}deg)`;
+                        }
+                    }, 20);
+                }, i * 30);
+            }
+        }
+
+        // Add floating animation to hero card
+        window.addEventListener('load', () => {
+            const heroSection = document.getElementById('heroSection');
+            if (heroSection) {
+                heroSection.style.animation = 'fadeIn 0.8s ease-out';
+            }
+        });
+    </script>
+</body>
+</html>
